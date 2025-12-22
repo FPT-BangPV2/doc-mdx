@@ -50,13 +50,14 @@ var pages = defineCollection({
         ]
       ]
     });
-    const id = document._meta.fileName.replace(".mdx", "");
-    const slug = document._meta.path;
-    const category = document._meta.directory;
+    const id = document._meta.fileName.replace(/\.mdx$/i, "");
+    const rawPath = document._meta.path;
+    const normalizedPath = rawPath.replace(/\\/g, "/").replace(/\.mdx$/i, "");
+    const category = document._meta.directory.replace(/\\/g, "/");
     return {
       id,
       ...document,
-      slug,
+      slug: normalizedPath,
       category,
       body
     };

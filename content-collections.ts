@@ -52,16 +52,25 @@ const pages = defineCollection({
       ],
     });
 
-    const id = document._meta.fileName.replace(".mdx", "");
+    // const id = document._meta.fileName.replace(".mdx", "");
+    const id = document._meta.fileName.replace(/\.mdx$/i, '');
+    // const slug = document._meta.path;
 
-    const slug = document._meta.path;
 
-    const category = document._meta.directory;
+    // _meta.path có thể là "overview/about.mdx" (POSIX) hoặc "overview\about.mdx" (Windows)
+    // Chuẩn hóa: đổi "\" -> "/", và bỏ ".mdx"
+    const rawPath = document._meta.path;
+    const normalizedPath = rawPath.replace(/\\/g, '/').replace(/\.mdx$/i, ''); // "overview/about"
+
+    const category = document._meta.directory.replace(/\\/g, '/');
+
+
+    // const category = document._meta.directory;
 
     return {
       id,
       ...document,
-      slug,
+      slug: normalizedPath,
       category,
       body,
     };
