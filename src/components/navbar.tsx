@@ -9,17 +9,17 @@ import ThemeButton from "@/components/theme-button";
 const socialIcons = [
   {
     title: "Discord",
-    href: "https://discord.gg/c2mKdBVt7n",
+    href: "https://discord.gg/xxx",
     icon: FaDiscord,
   },
   {
     title: "GitHub",
-    href: "https://github.com/shenlu89/litedocs",
+    href: "https://github.com/FPT-BangPV2/doc-mdx",
     icon: FaGithub,
   },
 ];
 
-interface Navbar extends HTMLAttributes<HTMLDivElement> { }
+interface Navbar extends HTMLAttributes<HTMLDivElement> {}
 
 export const AppNavbar: React.FC<Navbar> = ({
   className,

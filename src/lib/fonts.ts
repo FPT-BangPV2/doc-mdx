@@ -1,6 +1,5 @@
-
 // src/lib/fonts.ts
-import localFont from 'next/font/local';
+import localFont from "next/font/local";
 
 export async function loadGoogleFont(font: string, weight: number) {
   const url = `https://fonts.googleapis.com/css2?family=${font}:wght@${weight}&display=swap`;
@@ -29,22 +28,32 @@ export async function loadGoogleFont(font: string, weight: number) {
   throw new Error("failed to load font data");
 }
 
-
-
 // This configures the Next.js Font for Open Sans
 // We then export a variable and class name to be used
 // within Tailwind (tailwind.config.ts) and Storybook (preview.js)
 export const OPEN_SANS = localFont({
-  src: './public/static/fonts/open-sans.woff2',
-  display: 'fallback',
-  variable: '--font-open-sans',
+  variable: "--font-open-sans",
+  display: "swap", // 'swap' tốt hơn 'fallback' cho UX (ít FOIT)
+  src: [
+    {
+      path: "../../public/static/fonts/open-sans.woff2",
+      weight: "400",
+      style: "normal",
+    },
+  ],
 });
 
 // This configures the Next.js Font for IBM Plex Mono
 // We then export a variable and class name to be used
 // within Tailwind (tailwind.config.ts) and Storybook (preview.js)
 export const IBM_PLEX_MONO = localFont({
-  src: './public/static/fonts/ibm-plex-mono.woff2',
-  display: 'fallback',
-  variable: '--font-ibm-plex-mono',
+  variable: "--font-ibm-plex-mono",
+  display: "swap",
+  src: [
+    {
+      path: "../../public/static/fonts/ibm-plex-mono.woff2",
+      weight: "400",
+      style: "normal",
+    },
+  ],
 });

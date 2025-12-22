@@ -2,7 +2,8 @@ export const homePage = {
   metadata: {
     metadataBase: new URL("https://DocsMDX.dev"),
     title: {
-      default: "DocsMDX - A Next.js documentation template created with MDX, Tailwind CSS, and Content Collections. Built for speed and customization.",
+      default:
+        "DocsMDX - A Next.js documentation template created with MDX, Tailwind CSS, and Content Collections. Built for speed and customization.",
       template: `%s | DocsMDX`,
     },
     description:

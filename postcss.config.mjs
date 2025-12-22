@@ -1,8 +1,5 @@
 const config = {
-  plugins: {
-    "postcss-calc": {},
-    "@tailwindcss/postcss": { optimize: true },
-  },
+  plugins: ["@tailwindcss/postcss"],
 };
 
 export default config;

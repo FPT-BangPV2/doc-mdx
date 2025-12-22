@@ -1,4 +1,4 @@
-# Contributing to Docs
+# Contributing to MDXDocs
 
 We love your input! We want to make contributing to this project as easy and transparent as possible, whether it's:
 
@@ -8,15 +8,15 @@ We love your input! We want to make contributing to this project as easy and tra
 - Proposing new features
 - Becoming a maintainer
 
-## Report bugs using Github's [issues](https://github.com/shenlu89/litedocs/issues)
+## Report bugs using Github's [issues](https://github.com/FPT-BangPV2/doc-mdx/issues)
 
 We use GitHub issues to track public bugs. Report a bug by
-[opening a new issue](https://github.com/shenlu89/litedocs/issues/new); it's that easy!
+[opening a new issue](https://github.com/FPT-BangPV2/doc-mdx/issues/new); it's that easy!
 
 ## License
 
 By contributing, you agree that your contributions will be licensed under its
-[License](https://github.com/shenlu89/litedocs/blob/main/LICENSE).
+[License](https://github.com/FPT-BangPV2/doc-mdx/blob/main/LICENSE).
 
 ## Discuss changes before starting to work on them
 
